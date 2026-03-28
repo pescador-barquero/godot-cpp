@@ -2,10 +2,10 @@
 	"header": {
 		"version_major": 4,
 		"version_minor": 4,
-		"version_patch": 1,
-		"version_status": "stable",
-		"version_build": "official",
-		"version_full_name": "Godot Engine v4.4.1.stable.official"
+		"version_patch": 2,
+		"version_status": "rc",
+		"version_build": "custom_build",
+		"version_full_name": "Godot Engine v4.4.2.rc.custom_build"
 	},
 	"builtin_class_sizes": [
 		{
@@ -127691,6 +127691,34 @@
 					]
 				},
 				{
+					"name": "save_dds",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 2113323047,
+					"return_value": {
+						"type": "enum::Error"
+					},
+					"arguments": [
+						{
+							"name": "path",
+							"type": "String"
+						}
+					]
+				},
+				{
+					"name": "save_dds_to_buffer",
+					"is_const": true,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 2362200018,
+					"return_value": {
+						"type": "PackedByteArray"
+					}
+				},
+				{
 					"name": "save_webp",
 					"is_const": true,
 					"is_vararg": false,
@@ -128340,6 +128368,23 @@
 				},
 				{
 					"name": "load_ktx_from_buffer",
+					"is_const": false,
+					"is_vararg": false,
+					"is_static": false,
+					"is_virtual": false,
+					"hash": 680677267,
+					"return_value": {
+						"type": "enum::Error"
+					},
+					"arguments": [
+						{
+							"name": "buffer",
+							"type": "PackedByteArray"
+						}
+					]
+				},
+				{
+					"name": "load_dds_from_buffer",
 					"is_const": false,
 					"is_vararg": false,
 					"is_static": false,
